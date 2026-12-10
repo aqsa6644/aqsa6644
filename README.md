@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aqsa 👋
 
-<!--
-**aqsa6644/aqsa6644** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Student focused on Data Analysis & Machine Learning.**
 
-Here are some ideas to get you started:
+I build foundational ML models and apply computational skills to biological sciences. Learning in public and expanding my GitHub with data science projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+- **Language:** Python
+- **Libraries:** Pandas, Scikit-learn, Matplotlib
+
+#### 🧬 Focus
+Machine Learning & Health Data
+
+#### 🚀 What I'm Doing Right Now
+- Building foundational ML models .
+- Learning data manipulation and model training in Python.
+- Exploring how to apply computational skills to biological sciences.
